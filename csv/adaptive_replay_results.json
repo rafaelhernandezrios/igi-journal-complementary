@@ -1,0 +1,672 @@
+{
+  "config": {
+    "ema_lambda": 0.6,
+    "theta_lo": 1.0,
+    "theta_hi": 1.6,
+    "hysteresis": 0.12,
+    "persist_windows": 3,
+    "refractory_sec": 10.0,
+    "step_up": 0.08,
+    "step_down": 0.15,
+    "d_init": 0.5
+  },
+  "window_sec": 4.0,
+  "stride_sec": 2.0,
+  "scenario": "per-subject ramp rest->low->mid->high->rest, real LOSO load scores, imposed block order",
+  "baseline": {
+    "zone_agreement": {
+      "mean": 0.5595719346490771,
+      "std": 0.06232073026541159,
+      "n": 15
+    },
+    "switches_per_min": {
+      "mean": 1.031570855864952,
+      "std": 0.3770311976751346,
+      "n": 15
+    },
+    "actions_per_min": {
+      "mean": 0.568991565131935,
+      "std": 0.20911957674617357,
+      "n": 15
+    },
+    "latency_to_alta_s": {
+      "mean": 18.181818181818183,
+      "std": 36.115517143084034,
+      "n": 11
+    },
+    "latency_to_baja_s": {
+      "mean": 22.666666666666668,
+      "std": 15.674466143664635,
+      "n": 15
+    },
+    "d_range": {
+      "mean": 0.41599999999999987,
+      "std": 0.12945011909354642,
+      "n": 15
+    },
+    "alta_precision": {
+      "mean": 0.4008036567759632,
+      "std": 0.24265705718172506,
+      "n": 12
+    },
+    "baja_precision": {
+      "mean": 0.9004891565110864,
+      "std": 0.14910541112776093,
+      "n": 15
+    },
+    "alta_recall": {
+      "mean": 0.4059072814690643,
+      "std": 0.3878766174046852,
+      "n": 15
+    },
+    "baja_recall": {
+      "mean": 0.6958755333104674,
+      "std": 0.14135871579125353,
+      "n": 15
+    },
+    "false_alta_frac": {
+      "mean": 0.1480512524457816,
+      "std": 0.13193413705619025,
+      "n": 15
+    }
+  },
+  "per_subject": {
+    "1": {
+      "n_windows": 443,
+      "duration_min": 14.766666666666667,
+      "zone_agreement": 0.6862302483069977,
+      "switches_per_min": 0.47404063205417607,
+      "actions_per_min": 0.27088036117381487,
+      "alta_precision": null,
+      "baja_precision": 0.873015873015873,
+      "alta_recall": 0.0,
+      "baja_recall": 0.9821428571428571,
+      "false_alta_frac": 0.0,
+      "latency_to_alta_s": null,
+      "latency_to_baja_s": 4.0,
+      "d_final": 0.8199999999999998,
+      "d_range": 0.31999999999999984
+    },
+    "2": {
+      "n_windows": 713,
+      "duration_min": 23.766666666666666,
+      "zone_agreement": 0.5315568022440392,
+      "switches_per_min": 1.0098176718092566,
+      "actions_per_min": 0.5049088359046283,
+      "alta_precision": 1.0,
+      "baja_precision": 0.7683923705722071,
+      "alta_recall": 0.12,
+      "baja_recall": 0.6130434782608696,
+      "false_alta_frac": 0.0,
+      "latency_to_alta_s": 112.0,
+      "latency_to_baja_s": 36.0,
+      "d_final": 1.0,
+      "d_range": 0.5
+    },
+    "3": {
+      "n_windows": 402,
+      "duration_min": 13.4,
+      "zone_agreement": 0.6044776119402985,
+      "switches_per_min": 1.417910447761194,
+      "actions_per_min": 0.7462686567164178,
+      "alta_precision": 0.5377358490566038,
+      "baja_precision": 0.9411764705882353,
+      "alta_recall": 0.6627906976744186,
+      "baja_recall": 0.5833333333333334,
+      "false_alta_frac": 0.12189054726368159,
+      "latency_to_alta_s": 16.0,
+      "latency_to_baja_s": 28.0,
+      "d_final": 0.16,
+      "d_range": 0.6599999999999999
+    },
+    "4": {
+      "n_windows": 367,
+      "duration_min": 12.233333333333333,
+      "zone_agreement": 0.5231607629427792,
+      "switches_per_min": 0.7356948228882835,
+      "actions_per_min": 0.40871934604904636,
+      "alta_precision": 0.45416666666666666,
+      "baja_precision": 1.0,
+      "alta_recall": 1.0,
+      "baja_recall": 0.59375,
+      "false_alta_frac": 0.3569482288828338,
+      "latency_to_alta_s": 0.0,
+      "latency_to_baja_s": 16.0,
+      "d_final": 0.6699999999999998,
+      "d_range": 0.16999999999999982
+    },
+    "5": {
+      "n_windows": 522,
+      "duration_min": 17.4,
+      "zone_agreement": 0.49233716475095785,
+      "switches_per_min": 0.8620689655172414,
+      "actions_per_min": 0.4597701149425288,
+      "alta_precision": 0.0,
+      "baja_precision": 0.8985507246376812,
+      "alta_recall": 0.0,
+      "baja_recall": 0.484375,
+      "false_alta_frac": 0.038314176245210725,
+      "latency_to_alta_s": null,
+      "latency_to_baja_s": 34.0,
+      "d_final": 0.6799999999999997,
+      "d_range": 0.30000000000000004
+    },
+    "6": {
+      "n_windows": 382,
+      "duration_min": 12.733333333333333,
+      "zone_agreement": 0.5130890052356021,
+      "switches_per_min": 1.8848167539267018,
+      "actions_per_min": 1.0209424083769634,
+      "alta_precision": 0.23255813953488372,
+      "baja_precision": 0.5545454545454546,
+      "alta_recall": 0.10752688172043011,
+      "baja_recall": 0.7625,
+      "false_alta_frac": 0.08638743455497382,
+      "latency_to_alta_s": 0.0,
+      "latency_to_baja_s": 4.0,
+      "d_final": 0.8499999999999995,
+      "d_range": 0.34999999999999953
+    },
+    "7": {
+      "n_windows": 335,
+      "duration_min": 11.166666666666666,
+      "zone_agreement": 0.5432835820895522,
+      "switches_per_min": 1.2537313432835822,
+      "actions_per_min": 0.6268656716417911,
+      "alta_precision": 0.5238095238095238,
+      "baja_precision": 1.0,
+      "alta_recall": 0.88,
+      "baja_recall": 0.5333333333333333,
+      "false_alta_frac": 0.1791044776119403,
+      "latency_to_alta_s": 0.0,
+      "latency_to_baja_s": 36.0,
+      "d_final": 0.3699999999999999,
+      "d_range": 0.45000000000000007
+    },
+    "8": {
+      "n_windows": 566,
+      "duration_min": 18.866666666666667,
+      "zone_agreement": 0.4876325088339223,
+      "switches_per_min": 1.0600706713780919,
+      "actions_per_min": 0.5300353356890459,
+      "alta_precision": null,
+      "baja_precision": 0.5551839464882943,
+      "alta_recall": 0.0,
+      "baja_recall": 0.83,
+      "false_alta_frac": 0.0,
+      "latency_to_alta_s": null,
+      "latency_to_baja_s": 4.0,
+      "d_final": 1.0,
+      "d_range": 0.5
+    },
+    "9": {
+      "n_windows": 719,
+      "duration_min": 23.966666666666665,
+      "zone_agreement": 0.4909596662030598,
+      "switches_per_min": 1.376912378303199,
+      "actions_per_min": 0.7927677329624478,
+      "alta_precision": 0.08530805687203792,
+      "baja_precision": 0.9620253164556962,
+      "alta_recall": 0.1125,
+      "baja_recall": 0.7238095238095238,
+      "false_alta_frac": 0.26842837273991654,
+      "latency_to_alta_s": 0.0,
+      "latency_to_baja_s": 22.0,
+      "d_final": 0.030000000000000027,
+      "d_range": 0.52
+    },
+    "10": {
+      "n_windows": 402,
+      "duration_min": 13.4,
+      "zone_agreement": 0.5597014925373134,
+      "switches_per_min": 0.8208955223880596,
+      "actions_per_min": 0.5223880597014925,
+      "alta_precision": 0.32727272727272727,
+      "baja_precision": 0.9819277108433735,
+      "alta_recall": 0.5806451612903226,
+      "baja_recall": 0.8316326530612245,
+      "false_alta_frac": 0.27611940298507465,
+      "latency_to_alta_s": 72.0,
+      "latency_to_baja_s": 20.0,
+      "d_final": 0.3699999999999999,
+      "d_range": 0.45000000000000007
+    },
+    "11": {
+      "n_windows": 510,
+      "duration_min": 17.0,
+      "zone_agreement": 0.5372549019607843,
+      "switches_per_min": 0.47058823529411764,
+      "actions_per_min": 0.23529411764705882,
+      "alta_precision": null,
+      "baja_precision": 1.0,
+      "alta_recall": 0.0,
+      "baja_recall": 0.484375,
+      "false_alta_frac": 0.0,
+      "latency_to_alta_s": null,
+      "latency_to_baja_s": 64.0,
+      "d_final": 0.8199999999999998,
+      "d_range": 0.31999999999999984
+    },
+    "12": {
+      "n_windows": 438,
+      "duration_min": 14.6,
+      "zone_agreement": 0.6050228310502284,
+      "switches_per_min": 0.8219178082191781,
+      "actions_per_min": 0.4109589041095891,
+      "alta_precision": 0.35294117647058826,
+      "baja_precision": 1.0,
+      "alta_recall": 0.11214953271028037,
+      "baja_recall": 0.7142857142857143,
+      "false_alta_frac": 0.0502283105022831,
+      "latency_to_alta_s": 0.0,
+      "latency_to_baja_s": 26.0,
+      "d_final": 0.5199999999999999,
+      "d_range": 0.30000000000000004
+    },
+    "13": {
+      "n_windows": 428,
+      "duration_min": 14.266666666666667,
+      "zone_agreement": 0.6962616822429907,
+      "switches_per_min": 1.4018691588785046,
+      "actions_per_min": 0.8411214953271028,
+      "alta_precision": 0.5197368421052632,
+      "baja_precision": 1.0,
+      "alta_recall": 0.7821782178217822,
+      "baja_recall": 0.6875,
+      "false_alta_frac": 0.1705607476635514,
+      "latency_to_alta_s": 0.0,
+      "latency_to_baja_s": 20.0,
+      "d_final": 0.08,
+      "d_range": 0.5
+    },
+    "14": {
+      "n_windows": 377,
+      "duration_min": 12.566666666666666,
+      "zone_agreement": 0.5596816976127321,
+      "switches_per_min": 0.7161803713527851,
+      "actions_per_min": 0.4774535809018568,
+      "alta_precision": 0.3972602739726027,
+      "baja_precision": 0.992,
+      "alta_recall": 0.9560439560439561,
+      "baja_recall": 0.7560975609756098,
+      "false_alta_frac": 0.35013262599469497,
+      "latency_to_alta_s": 0.0,
+      "latency_to_baja_s": 22.0,
+      "d_final": 0.5199999999999999,
+      "d_range": 0.30000000000000004
+    },
+    "15": {
+      "n_windows": 437,
+      "duration_min": 14.566666666666666,
+      "zone_agreement": 0.562929061784897,
+      "switches_per_min": 1.1670480549199085,
+      "actions_per_min": 0.6864988558352403,
+      "alta_precision": 0.3788546255506608,
+      "baja_precision": 0.9805194805194806,
+      "alta_recall": 0.7747747747747747,
+      "baja_recall": 0.8579545454545454,
+      "false_alta_frac": 0.32265446224256294,
+      "latency_to_alta_s": 0.0,
+      "latency_to_baja_s": 4.0,
+      "d_final": 0.37999999999999984,
+      "d_range": 0.6000000000000001
+    }
+  },
+  "ablation_antioscillation": {
+    "none (raw score)": {
+      "zone_agreement": {
+        "mean": 0.5239300306379212,
+        "std": 0.05220000153193244,
+        "n": 15
+      },
+      "switches_per_min": {
+        "mean": 11.908958700119026,
+        "std": 2.330265241128345,
+        "n": 15
+      },
+      "actions_per_min": {
+        "mean": 6.921617918510434,
+        "std": 1.3709794527996606,
+        "n": 15
+      },
+      "latency_to_alta_s": {
+        "mean": 2.533333333333333,
+        "std": 5.584104424365846,
+        "n": 15
+      },
+      "latency_to_baja_s": {
+        "mean": 5.066666666666666,
+        "std": 8.999753083032642,
+        "n": 15
+      },
+      "d_range": {
+        "mean": 0.6886666666666666,
+        "std": 0.19479447858932983,
+        "n": 15
+      },
+      "alta_precision": {
+        "mean": 0.34762759929086134,
+        "std": 0.06983659928791962,
+        "n": 15
+      },
+      "baja_precision": {
+        "mean": 0.7989135583107985,
+        "std": 0.15859020833101545,
+        "n": 15
+      },
+      "alta_recall": {
+        "mean": 0.45862507385470475,
+        "std": 0.24035575437065546,
+        "n": 15
+      },
+      "baja_recall": {
+        "mean": 0.643913202903943,
+        "std": 0.06751918503364095,
+        "n": 15
+      },
+      "false_alta_frac": {
+        "mean": 0.19195223349080875,
+        "std": 0.08934425675942534,
+        "n": 15
+      }
+    },
+    "+ EMA": {
+      "zone_agreement": {
+        "mean": 0.5557561044955383,
+        "std": 0.050028620418513504,
+        "n": 15
+      },
+      "switches_per_min": {
+        "mean": 5.772428749224415,
+        "std": 1.2378951655829777,
+        "n": 15
+      },
+      "actions_per_min": {
+        "mean": 2.9276203939356664,
+        "std": 0.6307414011716358,
+        "n": 15
+      },
+      "latency_to_alta_s": {
+        "mean": 6.428571428571429,
+        "std": 11.617193450806841,
+        "n": 14
+      },
+      "latency_to_baja_s": {
+        "mean": 6.4,
+        "std": 9.991996797437437,
+        "n": 15
+      },
+      "d_range": {
+        "mean": 0.6453333333333333,
+        "std": 0.20748868777732324,
+        "n": 15
+      },
+      "alta_precision": {
+        "mean": 0.4219010129384236,
+        "std": 0.24241809476310902,
+        "n": 15
+      },
+      "baja_precision": {
+        "mean": 0.8743614191140363,
+        "std": 0.1482556926075273,
+        "n": 15
+      },
+      "alta_recall": {
+        "mean": 0.43231015865959527,
+        "std": 0.31853712175036114,
+        "n": 15
+      },
+      "baja_recall": {
+        "mean": 0.6718310048512479,
+        "std": 0.10903868757108226,
+        "n": 15
+      },
+      "false_alta_frac": {
+        "mean": 0.14892461799187157,
+        "std": 0.11257487783969528,
+        "n": 15
+      }
+    },
+    "+ dead-band": {
+      "zone_agreement": {
+        "mean": 0.5637494289955257,
+        "std": 0.05100655106961506,
+        "n": 15
+      },
+      "switches_per_min": {
+        "mean": 3.0715534285971455,
+        "std": 0.9460811569872315,
+        "n": 15
+      },
+      "actions_per_min": {
+        "mean": 1.5693178558987502,
+        "std": 0.48615584831933184,
+        "n": 15
+      },
+      "latency_to_alta_s": {
+        "mean": 15.692307692307692,
+        "std": 27.744395457280035,
+        "n": 13
+      },
+      "latency_to_baja_s": {
+        "mean": 7.333333333333333,
+        "std": 9.897249898611006,
+        "n": 15
+      },
+      "d_range": {
+        "mean": 0.586,
+        "std": 0.21247117451550923,
+        "n": 15
+      },
+      "alta_precision": {
+        "mean": 0.39302141670728147,
+        "std": 0.2355372588416695,
+        "n": 14
+      },
+      "baja_precision": {
+        "mean": 0.8879191864620332,
+        "std": 0.14299065696877455,
+        "n": 15
+      },
+      "alta_recall": {
+        "mean": 0.45285701417248647,
+        "std": 0.3531244268417837,
+        "n": 15
+      },
+      "baja_recall": {
+        "mean": 0.6708818361400923,
+        "std": 0.10987382168843833,
+        "n": 15
+      },
+      "false_alta_frac": {
+        "mean": 0.1447544541287719,
+        "std": 0.1111412392410773,
+        "n": 15
+      }
+    },
+    "+ persistence, refractory": {
+      "zone_agreement": {
+        "mean": 0.5595719346490771,
+        "std": 0.06232073026541159,
+        "n": 15
+      },
+      "switches_per_min": {
+        "mean": 1.031570855864952,
+        "std": 0.3770311976751346,
+        "n": 15
+      },
+      "actions_per_min": {
+        "mean": 0.568991565131935,
+        "std": 0.20911957674617357,
+        "n": 15
+      },
+      "latency_to_alta_s": {
+        "mean": 18.181818181818183,
+        "std": 36.115517143084034,
+        "n": 11
+      },
+      "latency_to_baja_s": {
+        "mean": 22.666666666666668,
+        "std": 15.674466143664635,
+        "n": 15
+      },
+      "d_range": {
+        "mean": 0.41599999999999987,
+        "std": 0.12945011909354642,
+        "n": 15
+      },
+      "alta_precision": {
+        "mean": 0.4008036567759632,
+        "std": 0.24265705718172506,
+        "n": 12
+      },
+      "baja_precision": {
+        "mean": 0.9004891565110864,
+        "std": 0.14910541112776093,
+        "n": 15
+      },
+      "alta_recall": {
+        "mean": 0.4059072814690643,
+        "std": 0.3878766174046852,
+        "n": 15
+      },
+      "baja_recall": {
+        "mean": 0.6958755333104674,
+        "std": 0.14135871579125353,
+        "n": 15
+      },
+      "false_alta_frac": {
+        "mean": 0.1480512524457816,
+        "std": 0.13193413705619025,
+        "n": 15
+      }
+    }
+  },
+  "sweep_theta_hi": {
+    "1.5": {
+      "zone_agreement": 0.5680018611668906,
+      "switches_per_min": 1.0152051997703455,
+      "latency_to_alta_s": 7.0,
+      "n_subj_detecting_alta": 12,
+      "alta_precision": 0.36386185974419,
+      "alta_recall": 0.5702195863797136,
+      "false_alta_frac": 0.20934549073875106
+    },
+    "1.6": {
+      "zone_agreement": 0.5595719346490771,
+      "switches_per_min": 1.031570855864952,
+      "latency_to_alta_s": 18.181818181818183,
+      "n_subj_detecting_alta": 11,
+      "alta_precision": 0.4008036567759632,
+      "alta_recall": 0.4059072814690643,
+      "false_alta_frac": 0.1480512524457816
+    },
+    "1.7": {
+      "zone_agreement": 0.5643704206463611,
+      "switches_per_min": 1.110529541036659,
+      "latency_to_alta_s": 45.2,
+      "n_subj_detecting_alta": 10,
+      "alta_precision": 0.36615315748384675,
+      "alta_recall": 0.28870056683151957,
+      "false_alta_frac": 0.0993445305535975
+    },
+    "1.8": {
+      "zone_agreement": 0.5713296471447076,
+      "switches_per_min": 0.9789978458064617,
+      "latency_to_alta_s": 39.111111111111114,
+      "n_subj_detecting_alta": 9,
+      "alta_precision": 0.4389154246325564,
+      "alta_recall": 0.18334351134154306,
+      "false_alta_frac": 0.05651051007708921
+    },
+    "1.9": {
+      "zone_agreement": 0.5752716720522368,
+      "switches_per_min": 0.9020454382480978,
+      "latency_to_alta_s": 46.75,
+      "n_subj_detecting_alta": 8,
+      "alta_precision": 0.4782187289562002,
+      "alta_recall": 0.14749777305478728,
+      "false_alta_frac": 0.04236960851827555
+    },
+    "2.0": {
+      "zone_agreement": 0.57994475184259,
+      "switches_per_min": 0.8360147277558333,
+      "latency_to_alta_s": 55.6,
+      "n_subj_detecting_alta": 5,
+      "alta_precision": 0.6568192384091965,
+      "alta_recall": 0.10479688053881601,
+      "false_alta_frac": 0.027781947117478424
+    }
+  },
+  "sweep_persistence": {
+    "1": {
+      "switches_per_min": 3.0715534285971455,
+      "actions_per_min": 1.4238139526672233,
+      "zone_agreement": 0.5637494289955257
+    },
+    "2": {
+      "switches_per_min": 1.7656199338874734,
+      "actions_per_min": 0.9100240909036679,
+      "zone_agreement": 0.5653647543569346
+    },
+    "3": {
+      "switches_per_min": 1.031570855864952,
+      "actions_per_min": 0.568991565131935,
+      "zone_agreement": 0.5595719346490771
+    },
+    "4": {
+      "switches_per_min": 0.7407557812222939,
+      "actions_per_min": 0.43816376637514526,
+      "zone_agreement": 0.5770901000181136
+    },
+    "5": {
+      "switches_per_min": 0.5602268918368059,
+      "actions_per_min": 0.35802326948067675,
+      "zone_agreement": 0.5706757914197537
+    }
+  },
+  "param_map": {
+    "RoboticArm.motionScale": {
+      "easiest": 0.45,
+      "ships": 0.75,
+      "hardest": 1.05
+    },
+    "PunctureTarget.radius": {
+      "easiest": 0.04,
+      "ships": 0.028,
+      "hardest": 0.018
+    },
+    "RingTarget.ringRadius": {
+      "easiest": 0.06,
+      "ships": 0.045,
+      "hardest": 0.032
+    },
+    "VerletThread.tenseThreshold": {
+      "easiest": 1.45,
+      "ships": 1.12,
+      "hardest": 0.95
+    },
+    "hapticGuidanceGain": {
+      "easiest": 1.4,
+      "ships": 1.0,
+      "hardest": 0.6
+    }
+  },
+  "scoring_map_not_modulated": {
+    "TrainingLevel.parTimeSec": {
+      "easiest": 180.0,
+      "ships": 120.0,
+      "hardest": 90.0
+    },
+    "TrainingLevel.parPathMeters": {
+      "easiest": 18.0,
+      "ships": 12.0,
+      "hardest": 9.0
+    },
+    "TrainingLevel.maxErrors": {
+      "easiest": 3,
+      "ships": 1,
+      "hardest": 0
+    }
+  }
+}

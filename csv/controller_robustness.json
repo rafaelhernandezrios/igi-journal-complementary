@@ -1,0 +1,515 @@
+{
+  "reference": {
+    "agreement": {
+      "mean": 0.5357075157089608,
+      "median": 0.5730659025787965,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.33120332976795736,
+      "median": 0.3614457831325301,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.3023152886108372,
+      "median": 0.2980132450331126,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.3886666666666666,
+      "median": 0.35,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.22199999999999992,
+      "median": 0.20999999999999988,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.6566666666666666,
+      "median": 0.6599999999999999,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.32933928265636986,
+      "median": 0.2687850467289718,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.4294972311422153,
+      "median": 0.472,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.2746218819924348,
+      "median": 0.1423611111111111,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 5.333333333333333,
+      "median": 6.0,
+      "n": 12
+    }
+  },
+  "signal_loss_30pct": {
+    "agreement": {
+      "mean": 0.5347237099514507,
+      "median": 0.5869565217391305,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.2284329326326198,
+      "median": 0.23560209424083772,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.22047324146994507,
+      "median": 0.17191977077363899,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.39199999999999996,
+      "median": 0.35999999999999993,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.26799999999999996,
+      "median": 0.2799999999999999,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.6193333333333333,
+      "median": 0.58,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.34039192451370565,
+      "median": 0.35000000000000003,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.4452400926173966,
+      "median": 0.392,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.2831894435627192,
+      "median": 0.1659919028340081,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 11.272727272727273,
+      "median": 8.0,
+      "n": 11
+    }
+  },
+  "perf_failing_always": {
+    "agreement": {
+      "mean": 0.5357075157089608,
+      "median": 0.5730659025787965,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.3023152886108372,
+      "median": 0.2980132450331126,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.15,
+      "median": 0.04999999999999999,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.15,
+      "median": 0.04999999999999999,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.5,
+      "median": 0.5,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.1803442701493444,
+      "median": 0.13387096774193552,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.4294972311422153,
+      "median": 0.472,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.2746218819924348,
+      "median": 0.1423611111111111,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 5.333333333333333,
+      "median": 6.0,
+      "n": 12
+    }
+  },
+  "perf_coping_always": {
+    "agreement": {
+      "mean": 0.5357075157089608,
+      "median": 0.5730659025787965,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.33120332976795736,
+      "median": 0.3614457831325301,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.3023152886108372,
+      "median": 0.2980132450331126,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.7786666666666666,
+      "median": 0.8199999999999998,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.5,
+      "median": 0.5,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.7786666666666666,
+      "median": 0.8199999999999998,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.6708785066074016,
+      "median": 0.6599999999999999,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.4294972311422153,
+      "median": 0.472,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.2746218819924348,
+      "median": 0.1423611111111111,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 5.333333333333333,
+      "median": 6.0,
+      "n": 12
+    }
+  },
+  "perf_failing_in_high_block": {
+    "agreement": {
+      "mean": 0.5357075157089608,
+      "median": 0.5730659025787965,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.29288921297772796,
+      "median": 0.3342618384401114,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.08200238365827733,
+      "median": 0.07614213197969544,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.2203129049525598,
+      "median": 0.19607843137254904,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.614,
+      "median": 0.6699999999999998,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.42866666666666664,
+      "median": 0.5,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.7006666666666667,
+      "median": 0.6699999999999998,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.5883174222216501,
+      "median": 0.5991891891891894,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.4294972311422153,
+      "median": 0.472,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.2746218819924348,
+      "median": 0.1423611111111111,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 5.333333333333333,
+      "median": 6.0,
+      "n": 12
+    }
+  },
+  "bias_plus_0.3": {
+    "agreement": {
+      "mean": 0.47469285589751886,
+      "median": 0.5033112582781457,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.2170499119509973,
+      "median": 0.20338983050847456,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.32733060405163095,
+      "median": 0.3342618384401114,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.21066666666666659,
+      "median": 0.21999999999999992,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.1306666666666666,
+      "median": 0.05999999999999989,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.5906666666666667,
+      "median": 0.58,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.2117161723621501,
+      "median": 0.1524107142857142,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.722417365509263,
+      "median": 0.8214285714285714,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.5240181018430984,
+      "median": 0.5789473684210527,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 7.454545454545454,
+      "median": 6.0,
+      "n": 11
+    }
+  },
+  "bias_minus_0.3": {
+    "agreement": {
+      "mean": 0.5001508810355291,
+      "median": 0.5921052631578947,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.3529410639336047,
+      "median": 0.297029702970297,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.13023992090995676,
+      "median": 0.12422360248447203,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.6019999999999999,
+      "median": 0.5899999999999999,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.3813333333333333,
+      "median": 0.43999999999999984,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.7253333333333333,
+      "median": 0.6599999999999999,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.5454052104272538,
+      "median": 0.5238709677419352,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.17704257906911453,
+      "median": 0.04375,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.07406754487002262,
+      "median": 0.00909090909090909,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 3.7142857142857144,
+      "median": 4.0,
+      "n": 14
+    }
+  },
+  "noise_x2": {
+    "agreement": {
+      "mean": 0.5253591690879307,
+      "median": 0.5544554455445545,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.4278976237455631,
+      "median": 0.3673469387755102,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.5425134330512515,
+      "median": 0.5329949238578681,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.1713333333333333,
+      "median": 0.08,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.08466666666666664,
+      "median": 0.0,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.58,
+      "median": 0.58,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.12881642447260344,
+      "median": 0.03373831775700933,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.6889267966800148,
+      "median": 0.6666666666666666,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.4498377131252956,
+      "median": 0.4881516587677725,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 7.866666666666666,
+      "median": 4.0,
+      "n": 15
+    }
+  },
+  "perf_only_relief_failing_in_high_block": {
+    "agreement": {
+      "mean": 0.5357075157089608,
+      "median": 0.5730659025787965,
+      "n": 15
+    },
+    "ups_per_min": {
+      "mean": 0.2745517492368668,
+      "median": 0.3342618384401114,
+      "n": 15
+    },
+    "downs_per_min": {
+      "mean": 0.9847956358148579,
+      "median": 0.7453416149068323,
+      "n": 15
+    },
+    "holds_per_min": {
+      "mean": 0.2203129049525598,
+      "median": 0.19607843137254904,
+      "n": 15
+    },
+    "d_final": {
+      "mean": 0.172,
+      "median": 0.16,
+      "n": 15
+    },
+    "d_min": {
+      "mean": 0.07066666666666666,
+      "median": 0.0,
+      "n": 15
+    },
+    "d_max": {
+      "mean": 0.6706666666666667,
+      "median": 0.6599999999999999,
+      "n": 15
+    },
+    "d_mean_high_block": {
+      "mean": 0.23298768339464185,
+      "median": 0.1665625,
+      "n": 15
+    },
+    "overload_frac_high_block": {
+      "mean": 0.4294972311422153,
+      "median": 0.472,
+      "n": 15
+    },
+    "overload_frac_other_blocks": {
+      "mean": 0.2746218819924348,
+      "median": 0.1423611111111111,
+      "n": 15
+    },
+    "lat_low_after_return_s": {
+      "mean": 5.333333333333333,
+      "median": 6.0,
+      "n": 12
+    }
+  }
+}

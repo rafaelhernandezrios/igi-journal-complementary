@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the chapter and this repository."
+title: "Supplementary material: Smart Universities and Simulation-Based Training — A Neuroadaptive Decision-Support Framework Based on Cognitive Load"
+type: software
+authors:
+  - family-names: "Hernández Ríos"
+    given-names: "Edgar Rafael"
+    affiliation: "Universidad Autónoma del Estado de Hidalgo"
+  - family-names: "Domínguez Ramírez"
+    given-names: "Omar Arturo"
+    affiliation: "Universidad Autónoma del Estado de Hidalgo"
+  - family-names: "Peñaloza"
+    given-names: "Christian"
+    affiliation: "Mirai Innovation Research Institute"
+  - family-names: "Rodríguez Lugo"
+    given-names: "Ventura"
+    affiliation: "Universidad Autónoma del Estado de Hidalgo"
+repository-code: "https://github.com/rafaelhernandezrios/igi-journal-complementary"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords: [EEG, cognitive load, theta/alpha ratio, neuroadaptive training, virtual reality, smart universities]
+preferred-citation:
+  type: book-section
+  title: "Smart Universities and Simulation-Based Training: A Neuroadaptive Decision-Support Framework Based on Cognitive Load"
+  authors:
+    - family-names: "Hernández Ríos"
+      given-names: "Edgar Rafael"
+    - family-names: "Domínguez Ramírez"
+      given-names: "Omar Arturo"
+    - family-names: "Peñaloza"
+      given-names: "Christian"
+    - family-names: "Rodríguez Lugo"
+      given-names: "Ventura"
+  collection-title: "Hybrid Artificial Intelligence Systems for Smart Universities: Decision Intelligence, Automation and Governance in Higher Education"
+  editors:
+    - family-names: "Ruiz Vanoye"
+      given-names: "Jorge"
+    - family-names: "Diaz Parra"
+      given-names: "Ocotlan"
+  publisher:
+    name: "IGI Global"
+  year: 2027

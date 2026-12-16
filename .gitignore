@@ -1,0 +1,7 @@
+raw_data/*
+!raw_data/README.md
+csv/eeg_all_samples.csv
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

@@ -1,0 +1,101 @@
+{
+  "n_subjects": 36,
+  "between_subject_spearman_effect": 0.9644787644787646,
+  "sign_agreement": 32,
+  "offline_increase_n": 31,
+  "online_increase_n": 27,
+  "offline_effect_median_ratio": 1.974642662908863,
+  "online_effect_median_ratio": 1.941226947156484,
+  "paired_diff_ln_median": -0.06528471776686623,
+  "paired_diff_wilcoxon_p": 0.005692560313036665,
+  "window_level_spearman_median": 0.955323286339329,
+  "window_level_spearman_iqr": [
+    0.9379627057434543,
+    0.9666747690811861
+  ],
+  "online_valid_fraction_rest_median": 0.9986149584487535,
+  "online_valid_fraction_task_median": 1.0,
+  "sensitivity": {
+    "reference (2 s, 0.5 s step, regional, linear, 150 uV, full rest)": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.941226947156484,
+      "n_increase": 27,
+      "spearman_vs_reference": 1.0,
+      "spearman_vs_offline": 0.9644787644787646,
+      "valid_rest_median": 0.9986149584487535,
+      "valid_task_median": 1.0
+    },
+    "log average (Eq. 3 form)": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.882470178118626,
+      "n_increase": 29,
+      "spearman_vs_reference": 0.9935649935649937,
+      "spearman_vs_offline": 0.9678249678249679,
+      "valid_rest_median": 0.9986149584487535,
+      "valid_task_median": 1.0
+    },
+    "window 1 s": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.9015807846771482,
+      "n_increase": 28,
+      "spearman_vs_reference": 0.9873873873873874,
+      "spearman_vs_offline": 0.9531531531531532,
+      "valid_rest_median": 0.9917355371900827,
+      "valid_task_median": 0.975609756097561
+    },
+    "window 4 s": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.9004258820627797,
+      "n_increase": 28,
+      "spearman_vs_reference": 0.9904761904761905,
+      "spearman_vs_offline": 0.9747747747747749,
+      "valid_rest_median": 1.0,
+      "valid_task_median": 1.0
+    },
+    "Fz/Pz only": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.888914512294015,
+      "n_increase": 30,
+      "spearman_vs_reference": 0.840926640926641,
+      "spearman_vs_offline": 0.798970398970399,
+      "valid_rest_median": 1.0,
+      "valid_task_median": 1.0
+    },
+    "threshold 100 uV": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.941226947156484,
+      "n_increase": 27,
+      "spearman_vs_reference": 0.9966537966537966,
+      "spearman_vs_offline": 0.9613899613899614,
+      "valid_rest_median": 0.997229916897507,
+      "valid_task_median": 1.0
+    },
+    "threshold 200 uV": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.941226947156484,
+      "n_increase": 27,
+      "spearman_vs_reference": 1.0,
+      "spearman_vs_offline": 0.9644787644787646,
+      "valid_rest_median": 0.9986149584487535,
+      "valid_task_median": 1.0
+    },
+    "baseline first 60 s": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.9020264586787112,
+      "n_increase": 28,
+      "spearman_vs_reference": 0.9137709137709138,
+      "spearman_vs_offline": 0.8646074646074647,
+      "valid_rest_median": 0.9986149584487535,
+      "valid_task_median": 1.0
+    },
+    "baseline first 120 s": {
+      "n_subjects_with_score": 36,
+      "median_ratio_task_vs_rest": 1.9296743348801464,
+      "n_increase": 28,
+      "spearman_vs_reference": 0.9642213642213643,
+      "spearman_vs_offline": 0.9431145431145431,
+      "valid_rest_median": 0.9986149584487535,
+      "valid_task_median": 1.0
+    }
+  }
+}

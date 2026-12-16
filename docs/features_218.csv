@@ -1,0 +1,219 @@
+feature,channel_or_region,description
+Fp1_mean,Fp1,mean amplitude
+Fp1_std,Fp1,standard deviation
+Fp1_min,Fp1,minimum
+Fp1_max,Fp1,maximum
+Fp1_rms,Fp1,root mean square
+Fp1_abs_mean,Fp1,mean absolute amplitude
+Fp1_bp_delta,Fp1,"absolute band power, delta"
+Fp1_bp_theta,Fp1,"absolute band power, theta"
+Fp1_bp_alpha,Fp1,"absolute band power, alpha"
+Fp1_bp_beta,Fp1,"absolute band power, beta"
+Fp1_bp_gamma,Fp1,"absolute band power, gamma"
+Fp1_bp_total,Fp1,total band power
+Fp1_rel_bp_delta,Fp1,"relative band power, delta"
+Fp1_rel_bp_theta,Fp1,"relative band power, theta"
+Fp1_rel_bp_alpha,Fp1,"relative band power, alpha"
+Fp1_rel_bp_beta,Fp1,"relative band power, beta"
+Fp1_rel_bp_gamma,Fp1,"relative band power, gamma"
+Fp1_theta_alpha_ratio,Fp1,theta/alpha ratio
+Fp1_beta_alpha_ratio,Fp1,beta/alpha ratio
+Fp1_theta_beta_ratio,Fp1,theta/beta ratio
+Fp1_engagement,Fp1,engagement index beta/(alpha+theta)
+Fp1_load_index,Fp1,theta/alpha ratio of the channel
+Fp1_spec_entropy,Fp1,spectral entropy
+Fp1_hjorth_activity,Fp1,Hjorth activity
+Fp1_hjorth_mobility,Fp1,Hjorth mobility
+Fp1_hjorth_complexity,Fp1,Hjorth complexity
+Fp2_mean,Fp2,mean amplitude
+Fp2_std,Fp2,standard deviation
+Fp2_min,Fp2,minimum
+Fp2_max,Fp2,maximum
+Fp2_rms,Fp2,root mean square
+Fp2_abs_mean,Fp2,mean absolute amplitude
+Fp2_bp_delta,Fp2,"absolute band power, delta"
+Fp2_bp_theta,Fp2,"absolute band power, theta"
+Fp2_bp_alpha,Fp2,"absolute band power, alpha"
+Fp2_bp_beta,Fp2,"absolute band power, beta"
+Fp2_bp_gamma,Fp2,"absolute band power, gamma"
+Fp2_bp_total,Fp2,total band power
+Fp2_rel_bp_delta,Fp2,"relative band power, delta"
+Fp2_rel_bp_theta,Fp2,"relative band power, theta"
+Fp2_rel_bp_alpha,Fp2,"relative band power, alpha"
+Fp2_rel_bp_beta,Fp2,"relative band power, beta"
+Fp2_rel_bp_gamma,Fp2,"relative band power, gamma"
+Fp2_theta_alpha_ratio,Fp2,theta/alpha ratio
+Fp2_beta_alpha_ratio,Fp2,beta/alpha ratio
+Fp2_theta_beta_ratio,Fp2,theta/beta ratio
+Fp2_engagement,Fp2,engagement index beta/(alpha+theta)
+Fp2_load_index,Fp2,theta/alpha ratio of the channel
+Fp2_spec_entropy,Fp2,spectral entropy
+Fp2_hjorth_activity,Fp2,Hjorth activity
+Fp2_hjorth_mobility,Fp2,Hjorth mobility
+Fp2_hjorth_complexity,Fp2,Hjorth complexity
+F7_mean,F7,mean amplitude
+F7_std,F7,standard deviation
+F7_min,F7,minimum
+F7_max,F7,maximum
+F7_rms,F7,root mean square
+F7_abs_mean,F7,mean absolute amplitude
+F7_bp_delta,F7,"absolute band power, delta"
+F7_bp_theta,F7,"absolute band power, theta"
+F7_bp_alpha,F7,"absolute band power, alpha"
+F7_bp_beta,F7,"absolute band power, beta"
+F7_bp_gamma,F7,"absolute band power, gamma"
+F7_bp_total,F7,total band power
+F7_rel_bp_delta,F7,"relative band power, delta"
+F7_rel_bp_theta,F7,"relative band power, theta"
+F7_rel_bp_alpha,F7,"relative band power, alpha"
+F7_rel_bp_beta,F7,"relative band power, beta"
+F7_rel_bp_gamma,F7,"relative band power, gamma"
+F7_theta_alpha_ratio,F7,theta/alpha ratio
+F7_beta_alpha_ratio,F7,beta/alpha ratio
+F7_theta_beta_ratio,F7,theta/beta ratio
+F7_engagement,F7,engagement index beta/(alpha+theta)
+F7_load_index,F7,theta/alpha ratio of the channel
+F7_spec_entropy,F7,spectral entropy
+F7_hjorth_activity,F7,Hjorth activity
+F7_hjorth_mobility,F7,Hjorth mobility
+F7_hjorth_complexity,F7,Hjorth complexity
+F3_mean,F3,mean amplitude
+F3_std,F3,standard deviation
+F3_min,F3,minimum
+F3_max,F3,maximum
+F3_rms,F3,root mean square
+F3_abs_mean,F3,mean absolute amplitude
+F3_bp_delta,F3,"absolute band power, delta"
+F3_bp_theta,F3,"absolute band power, theta"
+F3_bp_alpha,F3,"absolute band power, alpha"
+F3_bp_beta,F3,"absolute band power, beta"
+F3_bp_gamma,F3,"absolute band power, gamma"
+F3_bp_total,F3,total band power
+F3_rel_bp_delta,F3,"relative band power, delta"
+F3_rel_bp_theta,F3,"relative band power, theta"
+F3_rel_bp_alpha,F3,"relative band power, alpha"
+F3_rel_bp_beta,F3,"relative band power, beta"
+F3_rel_bp_gamma,F3,"relative band power, gamma"
+F3_theta_alpha_ratio,F3,theta/alpha ratio
+F3_beta_alpha_ratio,F3,beta/alpha ratio
+F3_theta_beta_ratio,F3,theta/beta ratio
+F3_engagement,F3,engagement index beta/(alpha+theta)
+F3_load_index,F3,theta/alpha ratio of the channel
+F3_spec_entropy,F3,spectral entropy
+F3_hjorth_activity,F3,Hjorth activity
+F3_hjorth_mobility,F3,Hjorth mobility
+F3_hjorth_complexity,F3,Hjorth complexity
+Fz_mean,Fz,mean amplitude
+Fz_std,Fz,standard deviation
+Fz_min,Fz,minimum
+Fz_max,Fz,maximum
+Fz_rms,Fz,root mean square
+Fz_abs_mean,Fz,mean absolute amplitude
+Fz_bp_delta,Fz,"absolute band power, delta"
+Fz_bp_theta,Fz,"absolute band power, theta"
+Fz_bp_alpha,Fz,"absolute band power, alpha"
+Fz_bp_beta,Fz,"absolute band power, beta"
+Fz_bp_gamma,Fz,"absolute band power, gamma"
+Fz_bp_total,Fz,total band power
+Fz_rel_bp_delta,Fz,"relative band power, delta"
+Fz_rel_bp_theta,Fz,"relative band power, theta"
+Fz_rel_bp_alpha,Fz,"relative band power, alpha"
+Fz_rel_bp_beta,Fz,"relative band power, beta"
+Fz_rel_bp_gamma,Fz,"relative band power, gamma"
+Fz_theta_alpha_ratio,Fz,theta/alpha ratio
+Fz_beta_alpha_ratio,Fz,beta/alpha ratio
+Fz_theta_beta_ratio,Fz,theta/beta ratio
+Fz_engagement,Fz,engagement index beta/(alpha+theta)
+Fz_load_index,Fz,theta/alpha ratio of the channel
+Fz_spec_entropy,Fz,spectral entropy
+Fz_hjorth_activity,Fz,Hjorth activity
+Fz_hjorth_mobility,Fz,Hjorth mobility
+Fz_hjorth_complexity,Fz,Hjorth complexity
+F4_mean,F4,mean amplitude
+F4_std,F4,standard deviation
+F4_min,F4,minimum
+F4_max,F4,maximum
+F4_rms,F4,root mean square
+F4_abs_mean,F4,mean absolute amplitude
+F4_bp_delta,F4,"absolute band power, delta"
+F4_bp_theta,F4,"absolute band power, theta"
+F4_bp_alpha,F4,"absolute band power, alpha"
+F4_bp_beta,F4,"absolute band power, beta"
+F4_bp_gamma,F4,"absolute band power, gamma"
+F4_bp_total,F4,total band power
+F4_rel_bp_delta,F4,"relative band power, delta"
+F4_rel_bp_theta,F4,"relative band power, theta"
+F4_rel_bp_alpha,F4,"relative band power, alpha"
+F4_rel_bp_beta,F4,"relative band power, beta"
+F4_rel_bp_gamma,F4,"relative band power, gamma"
+F4_theta_alpha_ratio,F4,theta/alpha ratio
+F4_beta_alpha_ratio,F4,beta/alpha ratio
+F4_theta_beta_ratio,F4,theta/beta ratio
+F4_engagement,F4,engagement index beta/(alpha+theta)
+F4_load_index,F4,theta/alpha ratio of the channel
+F4_spec_entropy,F4,spectral entropy
+F4_hjorth_activity,F4,Hjorth activity
+F4_hjorth_mobility,F4,Hjorth mobility
+F4_hjorth_complexity,F4,Hjorth complexity
+F8_mean,F8,mean amplitude
+F8_std,F8,standard deviation
+F8_min,F8,minimum
+F8_max,F8,maximum
+F8_rms,F8,root mean square
+F8_abs_mean,F8,mean absolute amplitude
+F8_bp_delta,F8,"absolute band power, delta"
+F8_bp_theta,F8,"absolute band power, theta"
+F8_bp_alpha,F8,"absolute band power, alpha"
+F8_bp_beta,F8,"absolute band power, beta"
+F8_bp_gamma,F8,"absolute band power, gamma"
+F8_bp_total,F8,total band power
+F8_rel_bp_delta,F8,"relative band power, delta"
+F8_rel_bp_theta,F8,"relative band power, theta"
+F8_rel_bp_alpha,F8,"relative band power, alpha"
+F8_rel_bp_beta,F8,"relative band power, beta"
+F8_rel_bp_gamma,F8,"relative band power, gamma"
+F8_theta_alpha_ratio,F8,theta/alpha ratio
+F8_beta_alpha_ratio,F8,beta/alpha ratio
+F8_theta_beta_ratio,F8,theta/beta ratio
+F8_engagement,F8,engagement index beta/(alpha+theta)
+F8_load_index,F8,theta/alpha ratio of the channel
+F8_spec_entropy,F8,spectral entropy
+F8_hjorth_activity,F8,Hjorth activity
+F8_hjorth_mobility,F8,Hjorth mobility
+F8_hjorth_complexity,F8,Hjorth complexity
+C4_mean,C4,mean amplitude
+C4_std,C4,standard deviation
+C4_min,C4,minimum
+C4_max,C4,maximum
+C4_rms,C4,root mean square
+C4_abs_mean,C4,mean absolute amplitude
+C4_bp_delta,C4,"absolute band power, delta"
+C4_bp_theta,C4,"absolute band power, theta"
+C4_bp_alpha,C4,"absolute band power, alpha"
+C4_bp_beta,C4,"absolute band power, beta"
+C4_bp_gamma,C4,"absolute band power, gamma"
+C4_bp_total,C4,total band power
+C4_rel_bp_delta,C4,"relative band power, delta"
+C4_rel_bp_theta,C4,"relative band power, theta"
+C4_rel_bp_alpha,C4,"relative band power, alpha"
+C4_rel_bp_beta,C4,"relative band power, beta"
+C4_rel_bp_gamma,C4,"relative band power, gamma"
+C4_theta_alpha_ratio,C4,theta/alpha ratio
+C4_beta_alpha_ratio,C4,beta/alpha ratio
+C4_theta_beta_ratio,C4,theta/beta ratio
+C4_engagement,C4,engagement index beta/(alpha+theta)
+C4_load_index,C4,theta/alpha ratio of the channel
+C4_spec_entropy,C4,spectral entropy
+C4_hjorth_activity,C4,Hjorth activity
+C4_hjorth_mobility,C4,Hjorth mobility
+C4_hjorth_complexity,C4,Hjorth complexity
+theta_Fz_over_alpha_C4,region,theta Fz over alpha C4
+frontal_mean_theta,region,frontal mean theta
+central_mean_theta,region,central mean theta
+front_minus_central_theta,region,front minus central theta
+frontal_mean_alpha,region,frontal mean alpha
+central_mean_alpha,region,central mean alpha
+front_minus_central_alpha,region,front minus central alpha
+frontal_mean_beta,region,frontal mean beta
+central_mean_beta,region,central mean beta
+front_minus_central_beta,region,front minus central beta
