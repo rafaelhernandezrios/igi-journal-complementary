@@ -17,8 +17,8 @@ authors:
     affiliation: "Universidad Autónoma del Estado de Hidalgo"
 repository-code: "https://github.com/rafaelhernandezrios/igi-journal-complementary"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-16"
+version: "1.1.0"
+date-released: "2026-12-17"
 keywords: [EEG, cognitive load, theta/alpha ratio, neuroadaptive training, virtual reality, smart universities]
 preferred-citation:
   type: book-section

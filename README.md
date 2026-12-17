@@ -57,11 +57,13 @@ Run every script from the repository root. The scripts that start from the windo
 | Table 3, rest vs task, mental arithmetic | `python scripts/zyma_streaming_sweep.py` | printed to the console |
 | Table 3, three levels (four tree-based models) and ordinal regression; controller replay | `python scripts/eeg_reserved_calibration_rerun.py --218` (about 25 min) | `csv/reserved_calibration_rerun_218.json`, `csv/ordinal_predictions_reserved_218.csv` |
 | Table 3, simple models, confidence intervals, confusion matrices | `python scripts/eeg_three_class_simple_baselines.py` | `csv/three_class_simple_baselines.json`, `csv/three_class_predictions_reserved.csv` |
-| Figure 3, decomposition of the index | `python scripts/cli_decomposition.py` | `csv/cli_decomposition.json` |
+| Figure 2, example participant with 95% bootstrap intervals | `python scripts/fig2_example_spectra.py` (needs `raw_data/Zyma/Subject00_1.edf` and `_2.edf`) | `figures/Fig2_example.png` |
+| Figure 3, decomposition of the index | `python scripts/cli_decomposition.py`, then `python scripts/fig3_decomposition_ci.py` | `csv/cli_decomposition.json`, `figures/Fig3_decomposition.png` |
 | Figure 5 | `python scripts/fig5_replay_precision_reserved.py` | `figures/Fig5_replay_precision.png` |
 | Controller stress tests | `python scripts/controller_robustness.py` | `csv/controller_robustness.json` |
 | Offline vs online agreement and sensitivity analysis (needs the raw `eegmat` files) | `python scripts/zyma_offline_online_agreement.py` | `csv/zyma_offline_online_agreement.json`, `csv/zyma_offline_online_agreement_subjects.csv` |
-| Processing time per window | `python scripts/bench_latency.py` | `csv/latency_bench.json` (hardware-dependent) |
+| Processing time per window, one window at a time (not end-to-end latency) | `python scripts/bench_latency.py` (calibration, inference, controller step, UDP hop); feature extraction in `csv/latency_features.json` | `csv/latency_bench.json`, `csv/latency_features.json` (Apple M1 Pro; hardware-dependent) |
+| Same, every stage including feature extraction and single-thread inference (complement) | `python scripts/bench_latency_stages.py` | `csv/latency_stages.json` (example run on one 2.1 GHz Intel Xeon core) |
 
 To rebuild the window features from the raw data:
 
@@ -90,6 +92,11 @@ Confusion matrix of the hierarchical forest (rows: true level; columns: predicte
 | **Low** | 323 | 449 | 64 |
 | **Optimal** | 97 | 1,687 | 299 |
 | **Overload** | 74 | 1,304 | 236 |
+
+## Changes
+
+- **v1.1.0** (December 2026): added `eeg_realtime_infer.py`, which `bench_latency.py` needs, and `csv/latency_features.json`; new `bench_latency_stages.py`, which times every stage including feature extraction and single-thread inference; scripts for Figures 2 and 3 with 95% bootstrap intervals; compatibility fix for NumPy versions without `np.trapz`. The stored `latency_bench.json` was produced with an earlier 224-feature file; re-running uses the 218-feature file.
+- **v1.0.0** (December 2026): first release.
 
 ## Notes and limitations
 

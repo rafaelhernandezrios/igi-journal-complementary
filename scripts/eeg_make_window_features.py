@@ -103,7 +103,7 @@ def bandpower(
     freqs, psd = welch(data, sf, nperseg=nperseg)
 
     idx_band = np.logical_and(freqs >= low, freqs <= high)
-    trapz_fn = getattr(np, "trapezoid", np.trapz)  # trapezoid since NumPy 1.22
+    trapz_fn = getattr(np, "trapezoid", None) or np.trapz  # trapezoid since NumPy 1.22
     return float(trapz_fn(psd[idx_band], freqs[idx_band]))
 
 
